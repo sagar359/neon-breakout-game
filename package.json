@@ -1,0 +1,11 @@
+{
+  "name": "neon-breakout-game",
+  "version": "1.0.0",
+  "description": "A neon brick-breaker game in vanilla JavaScript and HTML canvas",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
